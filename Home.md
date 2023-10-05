@@ -11,5 +11,11 @@ find the right DOM element by Id
 loop through the productArray
 Build an innerHTML from the dataObj that we get.
 remember to put a onclick on the images tag and it should call productCallback(productId);
-## categoreyCallback();
+## categoreyCallback(categoreyName);
+Get all the products that have that categorey name.
+take those products and them forward to buildProductGalleri(productArray, elementId, headline)
+Headline should be with our categorey name.
 ## productCallback(productId);
+I receive Id and asks for the user by that Id forwards the recevied user to buildProductId(product, elementId)
+## buildProductId(product, elementId);
+receives an data object and builds a detailed description of from that data object.
